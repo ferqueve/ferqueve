@@ -1,85 +1,70 @@
 <div align="center">
-  <img src="banner.jpeg" width="100%" height="200" alt="Banner de Fernando Quevedo" />
-  
-  <h1>Fernando Quevedo</h1>
-  <p><em>Implementación de IA en Educación | Docente | Analista TI</em></p>
-  
-  <p>
-    <a href="https://www.linkedin.com/in/fernando-quevedo-80847a35/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:ferqueve@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-    <a href="https://ferqueve.github.io"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  </p>
-</div>
+  <img src="banner.jpeg" width="100%" alt="Fernando Quevedo — professional banner" />  <h1>Fernando Quevedo</h1>
+  <p><strong>Licentiate in Information Technology | Software Developer | AI &amp; LLM Evaluation | Cloud &amp; DevOps | University Lecturer</strong></p>  <p>
+    <a href="https://www.linkedin.com/in/fernando-quevedo-80847a35/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:ferqueve@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://ferqueve.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+  </p>  <p>Salto, Uruguay &bull; Spanish / English (C1)</p>
+</div>About me
+Information Technology graduate with experience in software development, requirements analysis, IT infrastructure and university teaching. My professional interests focus on applied artificial intelligence, software engineering, cloud computing and the development of practical technology solutions.
 
----
+I combine a technical background with experience translating real-world needs into software requirements, designing solutions, validating functionality and communicating complex concepts. I am particularly interested in the development and evaluation of LLM-powered applications, data-driven solutions and reliable software delivery.
 
-## 🤖 Proyecto destacado: IA aplicada en educación
+Areas of focus
+- Software engineering and full-stack web development
+- Applied AI, generative AI, LLM integration and evaluation
+- Data analysis, SQL and data visualization
+- Cloud computing, containers and CI/CD
+- Requirements engineering, software quality and testing
+I am open to remote and hybrid technical opportunities, collaborative projects and applied technology research.
+Featured projects
+USM — UTEC Space Manager
+Information Technology capstone project · UTEC · 2026
 
-🔹 **Truck & Roll** – Chatbot con IA generativa que guía a estudiantes en el levantamiento de requerimientos mediante entrevistas simuladas.
+A web and mobile platform designed to centralize the management of university spaces and resources, replacing fragmented reservation workflows with role-based access, availability checks, notifications and traceable operations.
+- Web frontend and mobile access, with a Java-based backend and relational database.
+- Role-based workflows for requesting, managing and confirming reservations.
+- AI-assisted interaction, including conversational and voice capabilities.
+- Moodle integration explored through a proof of concept.
+- Automated testing, regression testing, performance and concurrency validation.
+- Containerized development and CI/CD pipelines.
+Technology stack: React · TypeScript · Tailwind CSS · Spring Boot · Java 21 · PostgreSQL · Redis · Docker · GitHub Actions · Railway
 
-🎤 Incluye interacción por voz y texto para una experiencia conversacional más natural.
+Earlier frontend prototype · Prototype demo
+Truck & Roll — AI-powered requirements interview simulator
+An educational conversational assistant that simulates stakeholder interviews, enabling students to practice requirements elicitation through generative AI. Supports text and voice interaction.
 
-👉 [Probar ahora](https://ferqueve.github.io/clases/ada/entrevistas-cliente.html)
+Technology stack: JavaScript · LLMs · Groq API · Speech recognition
 
----
-
-### 🧠 Sobre mí
-
-Soy Analista en TI y docente con experiencia en tecnología y educación, enfocado en la implementación de soluciones basadas en IA generativa (LLM) en entornos educativos.
-
-He desarrollado herramientas que integran IA para mejorar procesos de aprendizaje, incluyendo asistentes conversacionales para levantamiento de requerimientos y sistemas de evaluación automatizada mediante rúbricas.
-
-🔧 Me especializo en:
-- Implementación de IA generativa en educación
-- Desarrollo web y aplicaciones interactivas
-- Análisis de requerimientos y diseño de soluciones
-- Integración de tecnología en experiencias de aprendizaje
-
-> *"La enseñanza que deja huella no es la que se hace de cabeza a cabeza, sino de corazón a corazón."*  
-> — Howard G. Hendricks
-
----
-
-<img src="https://img.shields.io/badge/Portfolio-Activo-brightgreen?style=for-the-badge&logo=github" />
-
-# 🚀 Proyectos Destacados
-
-🔹 Algunos proyectos aún están en desarrollo.
-
-| Proyecto | Descripción | Tecnologías | Demo |
-|--------|-------------|------------|------|
-| [**Truck & Roll (Chatbot IA)**](https://ferqueve.github.io/clases/ada/entrevistas-cliente.html) | Asistente conversacional con IA generativa para simular entrevistas de levantamiento de requerimientos. Permite interacción por texto y reconocimiento de voz para una experiencia más natural. | <img src="https://img.shields.io/badge/LLM-IA-blue?style=flat" /> <img src="https://img.shields.io/badge/Groq-API-purple?style=flat" /> <img src="https://img.shields.io/badge/Voice-Enabled-green?style=flat" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" /> | [🤖 Probar chatbot](https://ferqueve.github.io/clases/ada/entrevistas-cliente.html) <br> <img src="https://img.shields.io/badge/Online-brightgreen?style=flat&logo=github" /> |
-| [**Batalla por el conocimiento**](https://github.com/ferqueve/presgit/juego) | Cuestionario interactivo con mecánica de combate educativo. | <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" /> | [🌐 Ver demo](https://ferqueve.github.io/presgit/juego) |
-| [**USM (UTEC Spaces Manager)**](https://github.com/ferqueve/usmfront) | Sistema de gestión de reservas de espacios en UTEC. | <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" /> | [🌐 Ver demo](https://ferqueve.github.io/USMFront/) |
-| [**BienestarFloral**](https://github.com/ferqueve/bienestar) | Sitio web de bienestar integral. | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" /> | [🌐 Ver demo](https://ferqueve.github.io/bienestar/) |
-
----
-
-### 🛠️ Habilidades Técnicas
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb,git,github,bootstrap" />
-</div>
-
----
-
-### 📊 Actividad en GitHub
-
+Try the interactive demo
+Additional projects
+Project	Description	Links
+Batalla por el conocimiento	Interactive educational quiz with game-based combat mechanics.	Repository · Demo
+BienestarFloral	Responsive website focused on holistic wellbeing.	Repository · Demo
+Teaching resources	Interactive materials and practical examples for software development, cloud computing and technology courses.	Repository · GitHub Pages
+Technical skills
+Area	Technologies and practices
+Programming	JavaScript, TypeScript, Python, Java, C#, SQL
+Web & mobile	React, Vite, HTML, CSS, Tailwind CSS, Node.js, React Native
+Backend	Spring Boot, .NET, REST APIs
+Data & analytics	PostgreSQL, MongoDB, Redis, Power BI, SQL
+Applied AI	Generative AI, LLM integration and evaluation, conversational assistants
+Cloud & DevOps	Docker, Docker Compose, Kubernetes, GitHub Actions, Git, Railway, OpenStack
+Quality engineering	Requirements analysis, test design, Selenium, TestLink, regression and concurrency testing
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ferqueve&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferqueve&layout=compact&theme=radical" width="48%" />
-</div>
-
----
-
-### 📫 Contacto
-
-📧 **Email**: ferqueve@gmail.com  
-💼 **LinkedIn**: https://www.linkedin.com/in/fernando-quevedo-80847a35/  
-🌐 **GitHub Pages**: https://ferqueve.github.io  
-
----
-
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cs,react,nodejs,spring,postgres,mongodb,redis,docker,kubernetes,git,github,githubactions&perline=8" alt="Selected technical skills" />
+</div>Education & teaching
+- Licenciatura en Tecnologías de la Información (Licentiate in Information Technology) — Universidad Tecnológica (UTEC), 2026.
+- Técnico Superior Universitario en Tecnologías de la Información — Universidad Tecnológica (UTEC), 2023.
+- University Lecturer — Universidad Católica del Uruguay (UCU), with teaching experience in software analysis and design, programming, databases, cloud computing and applied AI.
+GitHub activity
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ferqueve/ferqueve/output/github-contribution-grid-snake.svg" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ferqueve&show_icons=true&theme=radical" width="48%" alt="GitHub activity statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferqueve&layout=compact&theme=radical" width="48%" alt="Most-used languages in public repositories" />
+</div>Contact
+- Email: ferqueve@gmail.com
+- LinkedIn: Fernando Quevedo
+- Portfolio: ferqueve.github.io
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ferqueve/ferqueve/output/github-contribution-grid-snake.svg" alt="GitHub contribution visualization" />
 </div>
