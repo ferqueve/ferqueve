@@ -1,6 +1,6 @@
 <div align="center">
   <img src="banner.jpeg" width="100%" alt="Fernando Quevedo — professional banner" />  <h1>Fernando Quevedo</h1>
-  <p><strong>Licentiate in Information Technology | Software Developer | AI &amp; LLM Evaluation | Cloud &amp; DevOps | University Lecturer</strong></p>  <p>
+  <p><strong>Bachelor Degree in Information Technology | Software Developer | AI &amp; LLM Evaluation | Cloud &amp; DevOps | University Lecturer</strong></p>  <p>
     <a href="https://www.linkedin.com/in/fernando-quevedo-80847a35/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:ferqueve@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://ferqueve.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
